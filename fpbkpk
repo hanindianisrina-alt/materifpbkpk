@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Materi FPB dan KPK Kelas 5 SD</title>
+  <style>
+    body { font-family: 'Poppins', sans-serif; background: #f3f8ff; color: #333; margin: 0; padding: 20px; }
+    header { text-align: center; background: #4f6df5; color: white; padding: 15px; border-radius: 12px; }
+    section { background: white; margin-top: 20px; padding: 20px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    h2 { color: #4f6df5; }
+    button { background: #4f6df5; color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; margin: 10px 0; }
+    button:hover { background: #3e58d5; }
+    .question { background: #eef3ff; padding: 10px; border-radius: 8px; margin-top: 10px; }
+    .footer { text-align: center; margin-top: 40px; font-size: 14px; color: #555; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Materi Pembelajaran: FPB dan KPK</h1>
+    <p>Kelas 5 Sekolah Dasar</p>
+  </header>
+
+  <section>
+    <h2>Tujuan Pembelajaran</h2>
+    <ol>
+      <li>Melalui kegiatan analisis ciri-ciri soal cerita, peserta didik dapat membedakan jenis masalah yang harus diselesaikan menggunakan konsep FPB dan yang menggunakan konsep KPK dengan tepat. (C2)</li>
+      <li>Setelah berhasil mengidentifikasi jenis masalah, peserta didik dapat menyelesaikan soal cerita yang berkaitan dengan KPK atau FPB secara akurat dan menentukan jawabannya dengan benar. (P5)</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Penjelasan Materi</h2>
+    <h3>1️⃣ Faktor Persekutuan Terbesar (FPB)</h3>
+    <p><strong>FPB</strong> digunakan untuk masalah yang berkaitan dengan <u>pembagian</u> atau <u>sesuatu yang harus dibagi sama rata</u>.</p>
+    <p><b>Contoh soal:</b> Ibu memiliki 12 apel dan 8 jeruk. Berapa bungkus buah sama banyak yang bisa dibuat?</p>
+    <p><b>Penyelesaian dengan Pohon Faktor:</b></p>
+    <ul>
+      <li>12 = 2 × 2 × 3</li>
+      <li>8 = 2 × 2 × 2</li>
+      <li>Faktor persekutuan = 2 × 2 = <b>4</b> → Jadi FPB = 4</li>
+    </ul>
+
+    <h3>2️⃣ Kelipatan Persekutuan Terkecil (KPK)</h3>
+    <p><strong>KPK</strong> digunakan untuk masalah yang berkaitan dengan <u>kejadian berulang</u> atau <u>waktu bersama-sama</u>.</p>
+    <p><b>Contoh soal:</b> Ani belajar setiap 4 hari sekali, dan Budi setiap 6 hari sekali. Kapan mereka belajar bersama lagi?</p>
+    <p><b>Penyelesaian dengan Petak Sawah:</b></p>
+    <ul>
+      <li>4 = 2 × 2</li>
+      <li>6 = 2 × 3</li>
+      <li>Ambil semua faktor → 2 × 2 × 3 = <b>12</b> → Jadi KPK = 12</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Soal Acak Interaktif</h2>
+    <p>Klik tombol di bawah ini untuk menampilkan soal cerita acak FPB atau KPK!</p>
+    <button onclick="generateQuestion()">Tampilkan Soal</button>
+    <div id="question" class="question"></div>
+  </section>
+
+  <section>
+    <h2>Lembar Kerja Peserta Didik (LKPD)</h2>
+    <p>Gunakan LKPD ini untuk latihan mandiri. Klik tombol di bawah untuk mencetak LKPD.</p>
+    <button onclick="window.print()">🖨️ Cetak LKPD</button>
+    <div class="question">
+      <h4>LKPD - FPB dan KPK</h4>
+      <ol>
+        <li>Tuliskan perbedaan antara FPB dan KPK!</li>
+        <li>Buat 2 contoh soal cerita yang menggunakan FPB dan 2 soal yang menggunakan KPK!</li>
+        <li>Selesaikan salah satu soal di atas dengan <b>pohon faktor</b> atau <b>petak sawah</b>!</li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="footer">© 2025 Pembelajaran Matematika SD | FPB dan KPK</div>
+
+  <script>
+    const questions = [
+      '1️⃣ Ibu memiliki 24 kue dan 36 roti. Berapa banyak kotak yang dapat dibuat agar setiap kotak berisi jumlah kue dan roti sama banyak? (Gunakan FPB)',
+      '2️⃣ Dua lampu menyala bersamaan. Lampu A menyala setiap 8 detik, dan lampu B setiap 12 detik. Setelah berapa detik keduanya menyala bersamaan lagi? (Gunakan KPK)',
+      '3️⃣ Pak Budi memiliki 18 jeruk dan 30 apel. Ia ingin membaginya sama rata ke dalam beberapa kantong. Berapa kantong yang bisa ia buat? (Gunakan FPB)',
+      '4️⃣ Bus pertama berangkat setiap 10 menit, bus kedua setiap 15 menit. Setelah berapa menit mereka berangkat bersamaan? (Gunakan KPK)',
+      '5️⃣ Rina dan Sinta mengikuti kegiatan les. Rina setiap 9 hari, Sinta setiap 12 hari. Dalam berapa hari mereka akan bertemu lagi di les? (Gunakan KPK)'
+    ];
+
+    function generateQuestion() {
+      const randomIndex = Math.floor(Math.random() * questions.length);
+      document.getElementById('question').innerHTML = `<b>Soal:</b> ${questions[randomIndex]}`;
+    }
+  </script>
+</body>
+</html>
